@@ -1,5 +1,3 @@
-# CodexSentinel API Reference
-
 ## 📚 Core API Components
 
 ### Engine Package
